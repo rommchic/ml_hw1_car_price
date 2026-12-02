@@ -5,19 +5,19 @@ import matplotlib.pyplot as plt
 
 pages = {
     "Исследование данных": [
-        st.Page("basic_info.py", title="Обзор датасета", 
+        st.Page("pages/basic_info.py", title="Обзор датасета", 
                 icon=":material/database:", default=True),
-        st.Page("visualization.py", title="Визуализация данных", 
+        st.Page("pages/visualization.py", title="Визуализация данных", 
                 icon=":material/monitoring:"),
     ],
     "Анализ модели": [
-        st.Page("model_weights.py", title="Коэффициенты модели", 
+        st.Page("pages/model_weights.py", title="Коэффициенты модели", 
                 icon=":material/bar_chart:"),
     ],
     "Прогнозирование стоимости": [
-    st.Page("manual_prediction.py", title="Ручной ввод данных",
+    st.Page("pages/manual_prediction.py", title="Ручной ввод данных",
             icon=":material/edit_note:"),
-    st.Page("csv_prediction.py", title="Загрузка CSV",
+    st.Page("pages/csv_prediction.py", title="Загрузка CSV",
             icon=":material/upload_file:"),
     ],
 }
